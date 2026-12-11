@@ -1,0 +1,9 @@
+{
+  "schema": "synth.project/v1",
+  "name": "anatomyAtlas-spinal-cord",
+  "domain": "anatomy",
+  "fiction": false,
+  "quality_profile": "exhibit",
+  "entry_source": "source/spinal_cord.vibe",
+  "manifest": "manifest.q42.yaml"
+}
