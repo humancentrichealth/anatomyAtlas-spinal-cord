@@ -81,3 +81,13 @@ hero_3d_v2_upgrade:
   chromophore_sidecar: "dist/spinal-cord-hero-v2.emf_chromophores.json"
   unified_hmc_v2: "dist/spinal-cord-hero-v2.hmc"
   surface_rgba_sections: 0
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:e1ba4a3539857800a868402a203c32d64cf1f25bef1d6e514a2bba4388aa1ff2"
+  pre_upgrade_sha256: "e1ba4a3539857800a868402a203c32d64cf1f25bef1d6e514a2bba4388aa1ff2"
